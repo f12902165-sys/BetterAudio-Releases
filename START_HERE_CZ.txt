@@ -1,0 +1,31 @@
+BETTERAUDIO RELEASE SYSTEM V1
+=============================
+
+1. Rozbal ZIP a otevri slozku BetterAudio-Releases.
+2. Do installers vloz hotove EXE instalatory, napriklad:
+   installers\BETTEREQ\2.0.0\windows\BETTEREQ_Setup.exe
+   installers\BETTERTUNE\2.0.0\windows\BETTERTUNE_Setup.exe
+   Verze slozky musi odpovidat skutecne verzi instalatoru.
+   Pripravene slozky jsou jen priklady. Nazvy souboru bez mezer.
+   Mac: .pkg nebo .dmg do macos, jeden soubor na platformu/verzi.
+3. Volitelne spust CHECK_INSTALLERS_WINDOWS.bat (Python 3.11+).
+4. V GitHub Desktop: File > Add Local Repository, vyber tuto slozku,
+   pokud nabidne vytvoreni repository, potvrd. Vetev musi byt main.
+   Commitni vsechny soubory vcetne skryte slozky .github.
+5. Publish repository: BetterAudio-Releases, verejne (Public).
+   Odskrtni Keep this code private. Pokud uz repo existuje, pushni do nej.
+6. Na GitHubu otevri Actions > Publish BetterAudio installers.
+   Po pushi bezi automaticky. Pripadne Run workflow > main.
+7. Po zelenem vysledku najdes EXE v Releases a aktualni catalog.json.
+   Posli odkaz na repo, abychom mohli pripojit BetterAudio Hub.
+8. Pred dalsi aktualizaci v GitHub Desktop dej Fetch/Pull origin.
+   Pro novou verzi vytvor dalsi slozku (napr. 2.1.0), commit a push.
+
+Pozor: GitHub neprijima v Git soubor vetsi nez 100 MiB. Takovy soubor
+necommituj; v Releases vytvor novy tag napr. BETTEREQ-v2.1.0-windows,
+pridej instalator jako asset a zvol prerelease pro First Access.
+Po zverejneni se katalog obnovi. Asset musi byt mensi nez 2 GiB.
+
+First Access je vychozi verejny prerelease, ne soukromy pristup.
+Dalsi instrukce, stable kanal a reseni chyb: README.md.
+Instalatory ani aplikace BetterAudio Hub nejsou soucasti tohoto ZIPu.

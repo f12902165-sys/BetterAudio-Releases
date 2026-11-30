@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "repository": null,
+  "products": [
+    {
+      "id": "BETTERTUNE",
+      "name": "BETTERTUNE",
+      "description": "Pitch correction",
+      "accent": "#F5CD45",
+      "platforms": {}
+    },
+    {
+      "id": "BETTEREQ",
+      "name": "BETTEREQ",
+      "description": "Parametric equalizer",
+      "accent": "#EC629E",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERSTUTTER",
+      "name": "BETTERSTUTTER",
+      "description": "Rhythmic manipulation",
+      "accent": "#FF9A42",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERESS",
+      "name": "BETTERESS",
+      "description": "De-esser",
+      "accent": "#43D8EE",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERCOMP",
+      "name": "BETTERCOMP",
+      "description": "Compressor",
+      "accent": "#9254FF",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERVOX",
+      "name": "BETTERVOX",
+      "description": "Vocal processing",
+      "accent": null,
+      "platforms": {}
+    },
+    {
+      "id": "BETTERSTOP",
+      "name": "BETTERSTOP",
+      "description": "Tape stop",
+      "accent": null,
+      "platforms": {}
+    },
+    {
+      "id": "BETTERAUDIO-HUB",
+      "name": "BetterAudio Hub",
+      "description": "Plugin manager",
+      "accent": null,
+      "platforms": {}
+    }
+  ]
+}
