@@ -73,15 +73,15 @@
       "platforms": {
         "windows": {
           "first-access": {
-            "version": "2.0.0",
-            "tag": "BETTERESS-v2.0.0-windows",
-            "fileName": "BETTERESS_V2_Setup.exe",
-            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERESS-v2.0.0-windows/BETTERESS_V2_Setup.exe",
-            "sha256": "450cf6ef5fcc760746ca51970b133b65e753fe8e114b8a2d700c525fce4bc553",
-            "sizeBytes": 22006171,
-            "publishedAt": "2026-11-30T17:54:09Z",
-            "releaseNotes": "BETTERESS 2.0.0 — first-access.",
-            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERESS-v2.0.0-windows"
+            "version": "3.0.0",
+            "tag": "BETTERESS-v3.0.0-windows",
+            "fileName": "BETTERESS_V3_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERESS-v3.0.0-windows/BETTERESS_V3_Setup.exe",
+            "sha256": "aec38bedfba0c8cc2335254db32116cd3a0b956490d79f5ff4b90f57af4a08ab",
+            "sizeBytes": 22965956,
+            "publishedAt": "2026-11-30T20:39:43Z",
+            "releaseNotes": "BETTERESS 3.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERESS-v3.0.0-windows"
           }
         }
       }
