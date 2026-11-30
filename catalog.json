@@ -94,15 +94,15 @@
       "platforms": {
         "windows": {
           "first-access": {
-            "version": "2.0.0",
-            "tag": "BETTERCOMP-v2.0.0-windows",
-            "fileName": "BetterAudio_BETTERCOMP.exe",
-            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERCOMP-v2.0.0-windows/BetterAudio_BETTERCOMP.exe",
-            "sha256": "45196d28ce7b4481c4b627baf9c0badc87884eebf1950496856f42d78d6b6051",
-            "sizeBytes": 22018247,
-            "publishedAt": "2026-11-30T17:54:00Z",
-            "releaseNotes": "BETTERCOMP 2.0.0 — first-access.",
-            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERCOMP-v2.0.0-windows"
+            "version": "3.0.0",
+            "tag": "BETTERCOMP-v3.0.0-windows",
+            "fileName": "BETTERCOMP_V3_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERCOMP-v3.0.0-windows/BETTERCOMP_V3_Setup.exe",
+            "sha256": "211475752e40ed0595de9f4fc1f3a9d84e1666a5945deda25cd2fbb4b7b87b8e",
+            "sizeBytes": 23600626,
+            "publishedAt": "2026-11-30T20:44:23Z",
+            "releaseNotes": "BETTERCOMP 3.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERCOMP-v3.0.0-windows"
           }
         }
       }
