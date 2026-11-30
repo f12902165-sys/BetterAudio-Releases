@@ -19,6 +19,12 @@ PRODUCTS = {
     'BETTERVOX': ('Vocal processing', None),
     'BETTERSTOP': ('Tape stop', None),
     'BETTERAUDIO-HUB': ('Plugin manager', None),
+    'BETTERDELAY': ('Stereo delay', '#549BFF'),
+    'BETTERSPACE': ('Reverb', '#8FA8FF'),
+    'BETTERLIMIT': ('Mastering limiter', '#D0D7E2'),
+    'BETTERDOUBLER': ('Stereo doubler', '#EF83CC'),
+    'BETTERSATUR': ('Harmonic saturation', '#E7A252'),
+    'BETTERKEY': ('Key detection', '#56D5A2'),
 }
 EXTENSIONS = {'windows': {'.exe'}, 'macos': {'.pkg', '.dmg'}}
 VERSION = re.compile(r'(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)\Z', re.ASCII)
