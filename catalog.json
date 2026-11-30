@@ -1,41 +1,111 @@
 {
   "schemaVersion": 1,
-  "repository": null,
+  "repository": "f12902165-sys/BetterAudio-Releases",
   "products": [
     {
       "id": "BETTERTUNE",
       "name": "BETTERTUNE",
       "description": "Pitch correction",
       "accent": "#F5CD45",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "2.0.0",
+            "tag": "BETTERTUNE-v2.0.0-windows",
+            "fileName": "BETTERTUNE_V2_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERTUNE-v2.0.0-windows/BETTERTUNE_V2_Setup.exe",
+            "sha256": "90eac07a20945e5286ad0fb6c4b38ec00ba0f50b997e03ac1776d44df4df22a4",
+            "sizeBytes": 24646436,
+            "publishedAt": "2026-11-30T17:54:17Z",
+            "releaseNotes": "BETTERTUNE 2.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERTUNE-v2.0.0-windows"
+          }
+        }
+      }
     },
     {
       "id": "BETTEREQ",
       "name": "BETTEREQ",
       "description": "Parametric equalizer",
       "accent": "#EC629E",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "2.0.0",
+            "tag": "BETTEREQ-v2.0.0-windows",
+            "fileName": "BETTEREQ_V2_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTEREQ-v2.0.0-windows/BETTEREQ_V2_Setup.exe",
+            "sha256": "8b7ebd71e4d006ddcfa8c736727cc75d2ecf066002911fb1b67ea13cdde61209",
+            "sizeBytes": 27165108,
+            "publishedAt": "2026-11-30T17:54:05Z",
+            "releaseNotes": "BETTEREQ 2.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTEREQ-v2.0.0-windows"
+          }
+        }
+      }
     },
     {
       "id": "BETTERSTUTTER",
       "name": "BETTERSTUTTER",
       "description": "Rhythmic manipulation",
       "accent": "#FF9A42",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "2.0.0",
+            "tag": "BETTERSTUTTER-v2.0.0-windows",
+            "fileName": "BETTERSTUTTER_V2_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERSTUTTER-v2.0.0-windows/BETTERSTUTTER_V2_Setup.exe",
+            "sha256": "750ced10d61320270b120b51b35393818d8f5f751b47ed4d5cc78ead0d16e401",
+            "sizeBytes": 24528157,
+            "publishedAt": "2026-11-30T17:54:13Z",
+            "releaseNotes": "BETTERSTUTTER 2.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERSTUTTER-v2.0.0-windows"
+          }
+        }
+      }
     },
     {
       "id": "BETTERESS",
       "name": "BETTERESS",
       "description": "De-esser",
       "accent": "#43D8EE",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "2.0.0",
+            "tag": "BETTERESS-v2.0.0-windows",
+            "fileName": "BETTERESS_V2_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERESS-v2.0.0-windows/BETTERESS_V2_Setup.exe",
+            "sha256": "450cf6ef5fcc760746ca51970b133b65e753fe8e114b8a2d700c525fce4bc553",
+            "sizeBytes": 22006171,
+            "publishedAt": "2026-11-30T17:54:09Z",
+            "releaseNotes": "BETTERESS 2.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERESS-v2.0.0-windows"
+          }
+        }
+      }
     },
     {
       "id": "BETTERCOMP",
       "name": "BETTERCOMP",
       "description": "Compressor",
       "accent": "#9254FF",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "2.0.0",
+            "tag": "BETTERCOMP-v2.0.0-windows",
+            "fileName": "BetterAudio_BETTERCOMP.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERCOMP-v2.0.0-windows/BetterAudio_BETTERCOMP.exe",
+            "sha256": "45196d28ce7b4481c4b627baf9c0badc87884eebf1950496856f42d78d6b6051",
+            "sizeBytes": 22018247,
+            "publishedAt": "2026-11-30T17:54:00Z",
+            "releaseNotes": "BETTERCOMP 2.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERCOMP-v2.0.0-windows"
+          }
+        }
+      }
     },
     {
       "id": "BETTERVOX",
