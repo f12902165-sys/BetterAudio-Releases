@@ -10,15 +10,15 @@
       "platforms": {
         "windows": {
           "first-access": {
-            "version": "2.0.0",
-            "tag": "BETTERTUNE-v2.0.0-windows",
-            "fileName": "BETTERTUNE_V2_Setup.exe",
-            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERTUNE-v2.0.0-windows/BETTERTUNE_V2_Setup.exe",
-            "sha256": "90eac07a20945e5286ad0fb6c4b38ec00ba0f50b997e03ac1776d44df4df22a4",
-            "sizeBytes": 24646436,
-            "publishedAt": "2026-11-30T17:54:17Z",
-            "releaseNotes": "BETTERTUNE 2.0.0 — first-access.",
-            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERTUNE-v2.0.0-windows"
+            "version": "3.0.0",
+            "tag": "BETTERTUNE-v3.0.0-windows",
+            "fileName": "BETTERTUNE_V3_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERTUNE-v3.0.0-windows/BETTERTUNE_V3_Setup.exe",
+            "sha256": "47f9bdb213589c976d7c4a803f76e558d86479497bfc248c22de9dbb3823bcb5",
+            "sizeBytes": 29250888,
+            "publishedAt": "2026-11-30T20:57:13Z",
+            "releaseNotes": "BETTERTUNE 3.0.0 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERTUNE-v3.0.0-windows"
           }
         }
       }
