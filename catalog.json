@@ -127,6 +127,48 @@
       "description": "Plugin manager",
       "accent": null,
       "platforms": {}
+    },
+    {
+      "id": "BETTERDELAY",
+      "name": "BETTERDELAY",
+      "description": "Stereo delay",
+      "accent": "#549BFF",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERSPACE",
+      "name": "BETTERSPACE",
+      "description": "Reverb",
+      "accent": "#8FA8FF",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERLIMIT",
+      "name": "BETTERLIMIT",
+      "description": "Mastering limiter",
+      "accent": "#D0D7E2",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERDOUBLER",
+      "name": "BETTERDOUBLER",
+      "description": "Stereo doubler",
+      "accent": "#EF83CC",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERSATUR",
+      "name": "BETTERSATUR",
+      "description": "Harmonic saturation",
+      "accent": "#E7A252",
+      "platforms": {}
+    },
+    {
+      "id": "BETTERKEY",
+      "name": "BETTERKEY",
+      "description": "Key detection",
+      "accent": "#56D5A2",
+      "platforms": {}
     }
   ]
 }
