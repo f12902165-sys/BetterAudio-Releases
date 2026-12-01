@@ -168,7 +168,21 @@
       "name": "BETTERKEY",
       "description": "Key detection",
       "accent": "#56D5A2",
-      "platforms": {}
+      "platforms": {
+        "windows": {
+          "first-access": {
+            "version": "0.6.3",
+            "tag": "BETTERKEY-v0.6.3-windows",
+            "fileName": "BETTERKEY_V0.6.3_Setup.exe",
+            "downloadUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/download/BETTERKEY-v0.6.3-windows/BETTERKEY_V0.6.3_Setup.exe",
+            "sha256": "19bd86ef7575ae16c182438274d38280fa5c9781c00297be8a1b186697b46b6d",
+            "sizeBytes": 4349952,
+            "publishedAt": "2026-12-01T15:50:12Z",
+            "releaseNotes": "BETTERKEY 0.6.3 — first-access.",
+            "releaseUrl": "https://github.com/f12902165-sys/BetterAudio-Releases/releases/tag/BETTERKEY-v0.6.3-windows"
+          }
+        }
+      }
     }
   ]
 }
